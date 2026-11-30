@@ -1,0 +1,17 @@
+{
+  "name": "tron-e2026bot-1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "บอทต้อนรับสมาชิกใหม่ ส่งกติกา และให้เลือกได้หลายยศด้วยอิโมจิ",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3"
+  }
+}
